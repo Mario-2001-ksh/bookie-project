@@ -110,7 +110,7 @@ public class CategoryController {
 			cate.setImage(imgService.saveFile(cateDto.getFile()));
 		}
 		cateService.updateCategory(cate);
-		Message msg =  new Message("Category Updated!", HttpStatus.OK);
+		Message msg =  new Message("Category Updated!", HttpStatus.OK); 
 		return ResponseEntity.ok(msg);
 	}
 
